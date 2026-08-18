@@ -1,11 +1,186 @@
 {
+  "users": [
+    {
+      "id": 1,
+      "name": "Alice Johnson",
+      "username": "alicej",
+      "email": "alice.johnson@example.com"
+    },
+    {
+      "id": 2,
+      "name": "Brian Smith",
+      "username": "brians",
+      "email": "brian.smith@example.com"
+    },
+    {
+      "id": 3,
+      "name": "Carla Martinez",
+      "username": "carlam",
+      "email": "carla.martinez@example.com"
+    },
+    {
+      "id": 4,
+      "name": "Daniel Williams",
+      "username": "danw",
+      "email": "daniel.williams@example.com"
+    },
+    {
+      "id": 5,
+      "name": "Emma Brown",
+      "username": "emmab",
+      "email": "emma.brown@example.com"
+    },
+    {
+      "id": 6,
+      "name": "Frank Davis",
+      "username": "frankd",
+      "email": "frank.davis@example.com"
+    },
+    {
+      "id": 7,
+      "name": "Grace Wilson",
+      "username": "gracew",
+      "email": "grace.wilson@example.com"
+    },
+    {
+      "id": 8,
+      "name": "Henry Moore",
+      "username": "henrym",
+      "email": "henry.moore@example.com"
+    },
+    {
+      "id": 9,
+      "name": "Isabella Taylor",
+      "username": "isabellat",
+      "email": "isabella.taylor@example.com"
+    },
+    {
+      "id": 10,
+      "name": "Jack Anderson",
+      "username": "jacka",
+      "email": "jack.anderson@example.com"
+    }
+  ],
   "posts": [
     {
       "id": 1,
-      "title": "hello"
+      "userId": 1,
+      "title": "Getting Started with TypeScript",
+      "body": "TypeScript makes JavaScript development safer by adding static types and better tooling."
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "title": "My Favorite Development Tools",
+      "body": "A good editor, terminal, debugger, and version control workflow can make development much more productive."
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "title": "A Weekend in the Mountains",
+      "body": "The weather was perfect for hiking, and the views from the summit were incredible."
+    },
+    {
+      "id": 4,
+      "userId": 2,
+      "title": "Learning Something New",
+      "body": "Small, consistent improvements are often more effective than trying to master everything at once."
+    },
+    {
+      "id": 5,
+      "userId": 3,
+      "title": "Simple Recipes for Busy Days",
+      "body": "Quick meals do not need to be complicated. A few fresh ingredients can make a great dinner."
+    },
+    {
+      "id": 6,
+      "userId": 3,
+      "title": "Why I Like Reading",
+      "body": "Reading gives me a chance to explore new ideas and perspectives without leaving home."
+    },
+    {
+      "id": 7,
+      "userId": 4,
+      "title": "Building Better Habits",
+      "body": "The easiest habits to maintain are the ones that fit naturally into your existing routine."
+    },
+    {
+      "id": 8,
+      "userId": 4,
+      "title": "The Value of Teamwork",
+      "body": "Strong teams communicate clearly, share knowledge, and help each other solve difficult problems."
+    },
+    {
+      "id": 9,
+      "userId": 5,
+      "title": "Exploring New Cities",
+      "body": "Walking through unfamiliar neighborhoods is one of my favorite ways to discover a new city."
+    },
+    {
+      "id": 10,
+      "userId": 5,
+      "title": "Photography Tips for Beginners",
+      "body": "Good lighting and composition can make a bigger difference than expensive camera equipment."
+    },
+    {
+      "id": 11,
+      "userId": 6,
+      "title": "Understanding APIs",
+      "body": "APIs provide a structured way for different applications and services to communicate with each other."
+    },
+    {
+      "id": 12,
+      "userId": 6,
+      "title": "Keeping Projects Organized",
+      "body": "Clear folder structures, useful names, and consistent conventions make projects easier to maintain."
+    },
+    {
+      "id": 13,
+      "userId": 7,
+      "title": "Morning Coffee Thoughts",
+      "body": "Sometimes the best ideas arrive during a quiet morning with a cup of coffee."
+    },
+    {
+      "id": 14,
+      "userId": 7,
+      "title": "Making Time for Creativity",
+      "body": "Creativity becomes easier when you give yourself regular time to experiment without worrying about perfection."
+    },
+    {
+      "id": 15,
+      "userId": 8,
+      "title": "The Benefits of Walking",
+      "body": "A short daily walk can be a simple way to get outside, clear your head, and stay active."
+    },
+    {
+      "id": 16,
+      "userId": 8,
+      "title": "My Home Office Setup",
+      "body": "A comfortable chair, good lighting, and a clean desk make working from home much more enjoyable."
+    },
+    {
+      "id": 17,
+      "userId": 9,
+      "title": "Learning from Mistakes",
+      "body": "Mistakes are useful when you take the time to understand what happened and what you can change next time."
+    },
+    {
+      "id": 18,
+      "userId": 9,
+      "title": "Favorite Books This Year",
+      "body": "I have been exploring a mix of fiction, technology books, biographies, and essays."
+    },
+    {
+      "id": 19,
+      "userId": 10,
+      "title": "Planning a Productive Week",
+      "body": "Choosing a few important priorities at the beginning of the week helps keep distractions under control."
+    },
+    {
+      "id": 20,
+      "userId": 10,
+      "title": "Why Developers Love Open Source",
+      "body": "Open source projects provide opportunities to learn from others and contribute to software used around the world."
     }
-  ],
-  "profile": {
-    "name": "typicode"
-  }
+  ]
 }
